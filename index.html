@@ -2,17 +2,23 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>看護・医療系進路ナビ＆地域貢献シミュレーター</title>
+  <title>看護進路ナビ＆地域貢献シミュレーター</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>看護・医療系進路ナビ＆地域貢献シミュレーター</h1>
+  <h1>看護進路ナビ＆地域貢献シミュレーター</h1>
+  <p style="background: #ffffff; padding: 12px 16px; border-left: 4px solid #3aafa9; border-radius: 6px; margin-top: -10px; margin-bottom: 20px; font-size: 14px; color: #333; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);">
+    このサイトは看護師として就職を目指す皆さんの為のシミュレーターです。あなたの希望条件の重視度に合わせて統計データを用いてスコアを算出し、最もぴったりの都道府県をご紹介します。
+  </p>
 
   <div class="container">
     <!-- 左側：入力エリア -->
     <div class="input-box">
       <h2>1. 気になる地域を選ぶ</h2>
-      <p style="font-size: 13px; color: #555;">※プルダウンまたは右の地図から選択できます</p>
+      <p style="font-size: 13px; color: #555;">
+        ※プルダウンまたは右の地図から選択できます<br>
+        ※タイル地図の下にシミュレーション結果が表示されます
+      </p>
       <select id="prefSelect" onchange="calculate()"></select>
 
       <h2>2. 重視する条件（1〜5）</h2>
@@ -44,6 +50,9 @@
         <option value="5">5（とても重視する）</option>
       </select>
 
+      <p style="font-size: 12px; color: #666; margin-top: 16px; margin-bottom: 0;">
+        ※これによって個人が特定されることはありません
+      </p>
      
     </div>
 
